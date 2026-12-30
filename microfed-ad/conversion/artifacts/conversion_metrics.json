@@ -1,0 +1,234 @@
+{
+  "conv_ae": {
+    "model_name": "conv_ae",
+    "converter_backend": "ai_edge_litert_flatbuffer_v3",
+    "quant_mode": "full_int8_ptq",
+    "memory_tier": "ESP32-S3 Internal SRAM (512 KB total)",
+    "recommended_arena_kb": 24,
+    "parity_max_abs_diff": 4.76837158203125e-07,
+    "parity_mean_abs_diff": 7.147900760173798e-08,
+    "compression_ratio_fp32_to_int8": 2.66,
+    "fp32": {
+      "flatbuffer": {
+        "model_size_bytes": 30644,
+        "model_size_kb": 29.926,
+        "num_ops": 15,
+        "num_tensors": 31,
+        "unique_ops": [
+          "CONV_2D",
+          "DELEGATE",
+          "FULLY_CONNECTED",
+          "RESHAPE",
+          "RESIZE_NEAREST_NEIGHBOR"
+        ],
+        "flex_ops": [],
+        "tflite_micro_compatible_builtin": true,
+        "peak_live_activation_bytes": 6624,
+        "peak_live_activation_kb": 6.469,
+        "peak_step": 11,
+        "total_activations_no_reuse_kb": 9.438,
+        "metadata_overhead_bytes": 6944,
+        "estimated_tensor_arena_bytes": 15360,
+        "estimated_tensor_arena_kb": 15.0,
+        "input_dtype": "float32",
+        "output_dtype": "float32",
+        "input_quant": [
+          0.0,
+          0
+        ],
+        "output_quant": [
+          0.0,
+          0
+        ]
+      },
+      "eval": {
+        "val_mae": 0.0405,
+        "val_mae_std": 0.010761,
+        "threshold_3sigma": 0.072783,
+        "test_roc_auc": 0.940374,
+        "test_pr_auc": 0.842529,
+        "test_f1": 0.74079,
+        "test_precision": 0.911038,
+        "test_recall": 0.624153,
+        "pc_latency_mean_ms": 0.0055,
+        "pc_latency_median_ms": 0.0055,
+        "pc_latency_p95_ms": 0.0056,
+        "pc_latency_std_ms": 0.0001,
+        "n_bench_runs": 200
+      },
+      "path": "conversion\\artifacts\\conv_ae_fp32.tflite"
+    },
+    "int8": {
+      "flatbuffer": {
+        "model_size_bytes": 11528,
+        "model_size_kb": 11.258,
+        "num_ops": 15,
+        "num_tensors": 31,
+        "unique_ops": [
+          "CONV_2D",
+          "DELEGATE",
+          "FULLY_CONNECTED",
+          "RESHAPE",
+          "RESIZE_NEAREST_NEIGHBOR"
+        ],
+        "flex_ops": [],
+        "tflite_micro_compatible_builtin": true,
+        "peak_live_activation_bytes": 1680,
+        "peak_live_activation_kb": 1.641,
+        "peak_step": 11,
+        "total_activations_no_reuse_kb": 2.391,
+        "metadata_overhead_bytes": 6944,
+        "estimated_tensor_arena_bytes": 9216,
+        "estimated_tensor_arena_kb": 9.0,
+        "input_dtype": "int8",
+        "output_dtype": "int8",
+        "input_quant": [
+          0.003921568859368563,
+          -128
+        ],
+        "output_quant": [
+          0.003655130509287119,
+          -128
+        ]
+      },
+      "eval": {
+        "val_mae": 0.041306,
+        "val_mae_std": 0.010667,
+        "threshold_3sigma": 0.073306,
+        "test_roc_auc": 0.957066,
+        "test_pr_auc": 0.877081,
+        "test_f1": 0.782721,
+        "test_precision": 0.912782,
+        "test_recall": 0.685102,
+        "pc_latency_mean_ms": 0.0051,
+        "pc_latency_median_ms": 0.0045,
+        "pc_latency_p95_ms": 0.0067,
+        "pc_latency_std_ms": 0.0041,
+        "n_bench_runs": 200
+      },
+      "path": "conversion\\artifacts\\conv_ae_int8.tflite"
+    },
+    "onnx_path": "conversion\\artifacts\\conv_ae.onnx",
+    "header_path": "firmware\\include\\conv_ae_model.h"
+  },
+  "lstm_ae": {
+    "model_name": "lstm_ae",
+    "converter_backend": "ai_edge_litert_flatbuffer_v3",
+    "quant_mode": "hybrid_int8_weights_ptq",
+    "memory_tier": "ESP32-S3 External PSRAM required (unrolled LSTM arena exceeds safe internal SRAM budget)",
+    "recommended_arena_kb": 416,
+    "parity_max_abs_diff": 4.172325134277344e-07,
+    "parity_mean_abs_diff": 6.247622508226414e-08,
+    "compression_ratio_fp32_to_int8": 1.72,
+    "fp32": {
+      "flatbuffer": {
+        "model_size_bytes": 427740,
+        "model_size_kb": 417.715,
+        "num_ops": 1635,
+        "num_tensors": 2160,
+        "unique_ops": [
+          "ADD",
+          "CONCATENATION",
+          "DELEGATE",
+          "FULLY_CONNECTED",
+          "LOGISTIC",
+          "MUL",
+          "RESHAPE",
+          "SLICE",
+          "TANH"
+        ],
+        "flex_ops": [],
+        "tflite_micro_compatible_builtin": true,
+        "peak_live_activation_bytes": 3584,
+        "peak_live_activation_kb": 3.5,
+        "peak_step": 1567,
+        "total_activations_no_reuse_kb": 452.125,
+        "metadata_overhead_bytes": 418688,
+        "estimated_tensor_arena_bytes": 423936,
+        "estimated_tensor_arena_kb": 414.0,
+        "input_dtype": "float32",
+        "output_dtype": "float32",
+        "input_quant": [
+          0.0,
+          0
+        ],
+        "output_quant": [
+          0.0,
+          0
+        ]
+      },
+      "eval": {
+        "val_mae": 0.028675,
+        "val_mae_std": 0.004465,
+        "threshold_3sigma": 0.04207,
+        "test_roc_auc": 0.991273,
+        "test_pr_auc": 0.959925,
+        "test_f1": 0.935586,
+        "test_precision": 0.878968,
+        "test_recall": 1.0,
+        "pc_latency_mean_ms": 0.1975,
+        "pc_latency_median_ms": 0.173,
+        "pc_latency_p95_ms": 0.2847,
+        "pc_latency_std_ms": 0.0695,
+        "n_bench_runs": 200
+      },
+      "path": "conversion\\artifacts\\lstm_ae_fp32.tflite"
+    },
+    "int8": {
+      "flatbuffer": {
+        "model_size_bytes": 248624,
+        "model_size_kb": 242.797,
+        "num_ops": 1635,
+        "num_tensors": 2160,
+        "unique_ops": [
+          "ADD",
+          "CONCATENATION",
+          "DELEGATE",
+          "FULLY_CONNECTED",
+          "LOGISTIC",
+          "MUL",
+          "RESHAPE",
+          "SLICE",
+          "TANH"
+        ],
+        "flex_ops": [],
+        "tflite_micro_compatible_builtin": true,
+        "peak_live_activation_bytes": 3584,
+        "peak_live_activation_kb": 3.5,
+        "peak_step": 1567,
+        "total_activations_no_reuse_kb": 452.125,
+        "metadata_overhead_bytes": 418688,
+        "estimated_tensor_arena_bytes": 423936,
+        "estimated_tensor_arena_kb": 414.0,
+        "input_dtype": "float32",
+        "output_dtype": "float32",
+        "input_quant": [
+          0.0,
+          0
+        ],
+        "output_quant": [
+          0.0,
+          0
+        ]
+      },
+      "eval": {
+        "val_mae": 0.029122,
+        "val_mae_std": 0.004773,
+        "threshold_3sigma": 0.043441,
+        "test_roc_auc": 0.990856,
+        "test_pr_auc": 0.958122,
+        "test_f1": 0.940053,
+        "test_precision": 0.886887,
+        "test_recall": 1.0,
+        "pc_latency_mean_ms": 0.1164,
+        "pc_latency_median_ms": 0.1007,
+        "pc_latency_p95_ms": 0.1996,
+        "pc_latency_std_ms": 0.0564,
+        "n_bench_runs": 200
+      },
+      "path": "conversion\\artifacts\\lstm_ae_int8.tflite"
+    },
+    "onnx_path": null,
+    "header_path": "firmware\\include\\lstm_ae_model.h"
+  }
+}

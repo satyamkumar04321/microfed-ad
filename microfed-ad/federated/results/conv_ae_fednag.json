@@ -1,0 +1,12 @@
+{
+  "config": {
+    "arch": "conv_ae",
+    "window_size": 24,
+    "n_features": 3,
+    "c1": 32,
+    "c2": 16,
+    "latent_dim": 16
+  },
+  "strategy": "FedNAG",
+  "val_mae": 0.070124
+}

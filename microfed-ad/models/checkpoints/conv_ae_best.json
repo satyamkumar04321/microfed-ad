@@ -1,0 +1,16 @@
+{
+  "config": {
+    "arch": "conv_ae",
+    "window_size": 24,
+    "n_features": 3,
+    "c1": 32,
+    "c2": 16,
+    "latent_dim": 16
+  },
+  "model_name": "conv_ae",
+  "backend": "numpy_mirror_of_pytorch",
+  "threshold_3sigma": 0.07278269529342651,
+  "threshold_p99": 0.06976356357336044,
+  "val_mae": 0.040499646216630936,
+  "val_rmse": 0.054267920553684235
+}

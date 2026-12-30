@@ -1,0 +1,104 @@
+{
+  "model": "conv_ae_int8.tflite",
+  "model_size_kb": 11.258,
+  "window_size": 24,
+  "total_samples": 720,
+  "total_windows": 697,
+  "threshold_3sigma": 0.073306,
+  "normal_mae_mean": 0.047029,
+  "anomaly_mae_mean": 0.094618,
+  "accuracy": 0.8766,
+  "precision": 0.9336,
+  "recall": 0.7482,
+  "f1": 0.8307,
+  "pc_latency_mean_ms": 0.0052,
+  "pc_latency_p95_ms": 0.0086,
+  "detected_episodes": [
+    {
+      "start_s": 20.3,
+      "end_s": 20.4,
+      "peak_mae": 0.07558
+    },
+    {
+      "start_s": 20.5,
+      "end_s": 20.6,
+      "peak_mae": 0.07581
+    },
+    {
+      "start_s": 21.2,
+      "end_s": 21.3,
+      "peak_mae": 0.07766
+    },
+    {
+      "start_s": 21.4,
+      "end_s": 21.6,
+      "peak_mae": 0.07733
+    },
+    {
+      "start_s": 21.7,
+      "end_s": 32.9,
+      "peak_mae": 0.13315
+    },
+    {
+      "start_s": 47.2,
+      "end_s": 47.3,
+      "peak_mae": 0.07766
+    },
+    {
+      "start_s": 47.4,
+      "end_s": 47.5,
+      "peak_mae": 0.0763
+    },
+    {
+      "start_s": 50.4,
+      "end_s": 50.9,
+      "peak_mae": 0.077
+    },
+    {
+      "start_s": 51.1,
+      "end_s": 51.2,
+      "peak_mae": 0.07739
+    },
+    {
+      "start_s": 51.3,
+      "end_s": 51.4,
+      "peak_mae": 0.07541
+    },
+    {
+      "start_s": 51.5,
+      "end_s": 51.6,
+      "peak_mae": 0.07806
+    },
+    {
+      "start_s": 51.9,
+      "end_s": 52.1,
+      "peak_mae": 0.07859
+    },
+    {
+      "start_s": 52.4,
+      "end_s": 52.6,
+      "peak_mae": 0.07743
+    },
+    {
+      "start_s": 53.1,
+      "end_s": 53.3,
+      "peak_mae": 0.07547
+    },
+    {
+      "start_s": 53.4,
+      "end_s": 53.7,
+      "peak_mae": 0.08114
+    },
+    {
+      "start_s": 53.8,
+      "end_s": 53.9,
+      "peak_mae": 0.07432
+    },
+    {
+      "start_s": 54.1,
+      "end_s": 63.0,
+      "peak_mae": 0.156
+    }
+  ],
+  "plot_path": "demo\\demo_anomaly_detection.png"
+}

@@ -1,0 +1,5 @@
+model,precision,file,size_kb,tensor_arena_kb,system_overhead_kb,total_estimated_sram_kb,esp32_s3_sram_budget_kb,sram_margin_kb,fits_esp32_s3,latency_ms,latency_p95_ms,val_mae,io_dtype
+Conv-AE,FP32,conversion/conv_ae_fp32.tflite,6.96,16.75,120.0,143.71,512.0,368.29,True,0.0071,0.0111,0.050697,float32
+Conv-AE,INT8,conversion/conv_ae_int8.tflite,4.99,9.69,120.0,134.68,512.0,377.32,True,0.0062,0.0108,0.050873,int8
+LSTM-AE,FP32,conversion/lstm_ae_fp32.tflite,94.22,10.31,120.0,224.53,512.0,287.47,True,0.0294,0.0309,0.06094,float32
+LSTM-AE,INT8,conversion/lstm_ae_int8.tflite,119.67,8.58,120.0,248.25,512.0,263.75,True,0.0463,0.0599,0.065688,int8

@@ -1,0 +1,74 @@
+{
+  "execution_mode": "PC_SIMULATION_USING_GOOGLE_LITERT",
+  "model": "lstm_ae",
+  "header_verified": "firmware\\include\\lstm_ae_model.h",
+  "spiffs_model_bytes": 248624,
+  "spiffs_model_kb": 242.797,
+  "configured_arena_kb": 416.0,
+  "windows_processed": 697,
+  "anomalies_detected": 314,
+  "precision": 0.8981,
+  "recall": 1.0,
+  "f1": 0.9463,
+  "pc_sim_latency_mean_ms": 1.5267,
+  "pc_sim_latency_p95_ms": 2.388,
+  "esp32s3_paper_ref_latency_ms": null,
+  "sample_telemetry_head": [
+    {
+      "model": "lstm_ae",
+      "window_id": 1,
+      "latency_ms": 1.5534,
+      "mae": 0.03292,
+      "threshold": 0.04344,
+      "anomaly": 0,
+      "ground_truth": 0
+    },
+    {
+      "model": "lstm_ae",
+      "window_id": 2,
+      "latency_ms": 1.3502,
+      "mae": 0.03422,
+      "threshold": 0.04344,
+      "anomaly": 0,
+      "ground_truth": 0
+    },
+    {
+      "model": "lstm_ae",
+      "window_id": 3,
+      "latency_ms": 1.3245,
+      "mae": 0.03653,
+      "threshold": 0.04344,
+      "anomaly": 0,
+      "ground_truth": 0
+    }
+  ],
+  "sample_telemetry_anomaly": [
+    {
+      "model": "lstm_ae",
+      "window_id": 38,
+      "latency_ms": 1.0236,
+      "mae": 0.04448,
+      "threshold": 0.04344,
+      "anomaly": 1,
+      "ground_truth": 0
+    },
+    {
+      "model": "lstm_ae",
+      "window_id": 165,
+      "latency_ms": 2.5222,
+      "mae": 0.04837,
+      "threshold": 0.04344,
+      "anomaly": 1,
+      "ground_truth": 0
+    },
+    {
+      "model": "lstm_ae",
+      "window_id": 166,
+      "latency_ms": 1.9197,
+      "mae": 0.04789,
+      "threshold": 0.04344,
+      "anomaly": 1,
+      "ground_truth": 0
+    }
+  ]
+}

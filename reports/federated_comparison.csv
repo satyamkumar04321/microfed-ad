@@ -1,0 +1,4 @@
+strategy,rounds,local_epochs,n_clients,final_val_mae,best_val_mae,best_round,final_test_normal_last_mae,final_test_anomaly_last_mae,final_roc_auc,final_f1,hyperparams
+FedAvg,18,2,4,0.053411,0.053311,17,0.067744,0.111406,0.7582,0.4119,standard weighted avg
+FedProx,18,2,4,0.065759,0.065759,18,0.102142,0.169875,0.8202,0.5128,mu=0.05
+FedNAG,18,2,4,0.048596,0.048596,18,0.056538,0.09331,0.7771,0.4305,"beta=0.6, lr_s=1.0"

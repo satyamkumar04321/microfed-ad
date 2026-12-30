@@ -1,0 +1,35 @@
+{
+  "feature_cols": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "window_size": 24,
+  "n_features": 5,
+  "data_min": [
+    296.20001220703125,
+    307.20001220703125,
+    1183.0,
+    12.699999809265137,
+    0.0
+  ],
+  "data_max": [
+    304.5,
+    313.79998779296875,
+    2643.0,
+    70.0,
+    246.0
+  ],
+  "data_range": [
+    8.29998779296875,
+    6.5999755859375,
+    1460.0,
+    57.30000019073486,
+    246.0
+  ],
+  "dataset": "UCI AI4I 2020 Predictive Maintenance (ID 601)",
+  "stride": 1,
+  "seed": 42
+}
