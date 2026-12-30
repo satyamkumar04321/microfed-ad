@@ -149,6 +149,18 @@ Real captures from `http://localhost:8501` saved under `docs/screenshots/`:
 
 ---
 
+## Deploy on Render (1-Click Blueprint)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/satyamkumar04321/microfed-ad)
+
+Manual Render Web Service settings (if not using `render.yaml`):
+- **Environment:** `Python 3` (`PYTHON_VERSION=3.12.7`)
+- **Build Command:** `pip install --upgrade pip && pip install -r requirements.txt`
+- **Start Command:** `streamlit run dashboard/app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false`
+- **Health Check Path:** `/_stcore/health`
+
+---
+
 ## Disclaimer
 
 Measured on PC using Google's `ai-edge-litert` TFLite Python interpreter; hardware latency will differ on a 240 MHz ESP32-S3 microcontroller. Physical ESP32-S3 deployment is listed as future work.
